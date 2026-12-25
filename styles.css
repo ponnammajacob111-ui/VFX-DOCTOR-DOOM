@@ -1,0 +1,12 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body,#root{height:100%;overflow:hidden;font-family:system-ui,sans-serif;color:#fff;user-select:none}
+canvas{display:block;width:100%;height:100%;touch-action:none}
+.menu{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px;padding:8vmin;background:linear-gradient(0deg,#101a35ee,#101a3500 75%)}
+h1{font:italic 900 clamp(48px,13vmin,120px)/.9 Impact,'Arial Narrow',sans-serif;text-shadow:5px 5px 0 #d93a2b}
+button{font:800 22px system-ui;padding:14px 56px;background:#ffc83d;color:#101a35;border:0;cursor:pointer}
+button:focus-visible{outline:4px solid #fff}
+.fps,.help{position:fixed;top:calc(10px + env(safe-area-inset-top));background:#101a35aa;padding:6px 10px;font-size:13px}
+.fps{left:10px}.help{right:10px}
+.stick{position:fixed;left:24px;bottom:calc(24px + env(safe-area-inset-bottom));width:120px;height:120px;border-radius:50%;border:2px solid #fff9;background:#101a3555;touch-action:none}
+.stick i{position:absolute;left:34px;top:34px;width:48px;height:48px;border-radius:50%;background:#ffc83d;pointer-events:none}
+@media(pointer:fine){.stick{display:none}}
